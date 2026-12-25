@@ -224,3 +224,7 @@ __marimo__/
 
 .DS_Store
 *.db
+
+.vscode/
+__pycache__/
+.env
