@@ -74,7 +74,7 @@ btn.onclick = async () => {
   btn.disabled = true;
   msg.textContent = "Running, this can take a few minutes...";
   const res = await fetch("/api/run", { method: "POST" });
-  msg.textContent = res.ok ? "Done" : "Not allowed or failed";
+  msg.textContent = res.ok ? "Done" : "Live demo is view-only";
   btn.disabled = false;
   load();
 };
